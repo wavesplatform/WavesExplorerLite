@@ -9664,6 +9664,22 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-router@npm:7.15.1":
+  version: 7.15.1
+  resolution: "react-router@npm:7.15.1"
+  dependencies:
+    cookie: "npm:^1.0.1"
+    set-cookie-parser: "npm:^2.6.0"
+  peerDependencies:
+    react: ">=18"
+    react-dom: ">=18"
+  peerDependenciesMeta:
+    react-dom:
+      optional: true
+  checksum: 10c0/3daff5404c7de1429447e735f1ee7e070d4f11632f589cec70c5171f2357be9cada2162f780bc9061eb153646109ad6e80c2d10a6b27256593f28a66945f4c76
+  languageName: node
+  linkType: hard
+
 "react-scroll-up@npm:^1.4.0":
   version: 1.4.0
   resolution: "react-scroll-up@npm:1.4.0"
@@ -11539,7 +11555,7 @@ __metadata:
     react-google-recaptcha-v3: "npm:^1.11.0"
     react-infinite-scroller: "npm:^1.2.6"
     react-modal: "npm:3.16.3"
-    react-router: "npm:7.13.1"
+    react-router: "npm:7.15.1"
     react-router-dom: "npm:7.13.1"
     react-scroll-up: "npm:^1.4.0"
     react-test-renderer: "npm:^19.1.1"
