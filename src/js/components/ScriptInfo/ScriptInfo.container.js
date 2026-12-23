@@ -2,7 +2,6 @@ import React from 'react';
 import PropTypes from 'prop-types';
 
 import {BASE64_FORMAT, DECOMPILED_FORMAT, ScriptInfoView} from './ScriptInfo.view';
-import {decompile} from "@waves/ride-js";
 import {withRouter} from "../../withRouter";
 
 class ScriptInfoContainer extends React.Component {
@@ -35,9 +34,10 @@ class ScriptInfoContainer extends React.Component {
         }
     };
 
-    setDecompiledScript = () => {
+    setDecompiledScript = async () => {
         if (this.props.script) {
             try {
+                const {decompile} = await import("@waves/ride-js");
                 const decompilationResult = decompile(this.props.script);
                 const decompiledScript = !decompilationResult.error ? decompilationResult.result : decompilationResult.error;
                 this.setState({value: decompiledScript});

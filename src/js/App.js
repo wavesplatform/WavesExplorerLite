@@ -11,24 +11,14 @@ import Tooltip from './components/Tooltip';
 import Search from './Search';
 import Header from './Header';
 import NavBar from './NavBar';
-import MainPage from './pages/MainPage';
-import PeersPage from './pages/PeersPage';
-import NodesPage from './pages/NodesPage';
-import BlocksPage from './pages/BlocksPage';
-import FinalityInfoPage from './pages/FinalityInfoPage';
-import SingleBlockPage from './pages/SingleBlockPage';
-import SingleTransactionPage from './pages/SingleTransactionPage';
-import SingleLeasePage from './pages/SingleLeasePage';
-import SingleAddressPage from './pages/SingleAddressPage';
-import SingleAliasPage from './pages/SingleAliasPage';
-import SingleAssetPage from './pages/SingleAssetPage';
-import FaucetPage from './pages/FaucetPage'
-import UnsupportedPage from './pages/UnsupportedPage';
-import ConvertEthPage from './pages/ConvertEthPage';
 import {withRouter} from "./withRouter";
 
 const routeParams = routeParamsBuilder(ServiceFactory.global().configurationService().all());
 const routes = routeBuilder(routeParams.networkId);
+const lazyPage = loadPage => async () => {
+    const {default: Component} = await loadPage();
+    return {Component};
+};
 
 ServiceFactory.global().errorReportingService().initialize();
 ServiceFactory.global().analyticsService().initialize();
@@ -100,22 +90,20 @@ class App extends React.Component {
             <BrowserRouter basename={__BASE_PATH__}>
                 <Routes>
                     <Route path={routes.root} element={<RoutedAppContainer/>}>
-                        <Route index element={<MainPage/>}/>
-                        <Route path={routes.blocks.one(routeParams.blockHeight)} element={<SingleBlockPage/>}/>
-                        <Route path={routes.blocks.list} element={<BlocksPage/>}/>
-                        <Route path={routes.finalityInfo.list} element={<FinalityInfoPage/>}/>
-                        <Route path={routes.transactions.one(routeParams.transactionId)}
-                               element={<SingleTransactionPage/>}/>
-                        <Route path={routes.leases.one(routeParams.leaseId)} element={<SingleLeasePage/>}/>
-                        <Route path={routes.addresses.one(routeParams.address)} element={<SingleAddressPage/>}/>
-                        <Route path={routes.addresses.one(routeParams.address, routeParams.tab)}
-                               element={<SingleAddressPage/>}/>
-                        <Route path={routes.aliases.one(routeParams.alias)} element={<SingleAliasPage/>}/>
-                        <Route path={routes.assets.one(routeParams.assetId)} element={<SingleAssetPage/>}/>
-                        <Route path={routes.nodes.list} element={<NodesPage/>}/>
-                        <Route path={routes.peers.list} element={<PeersPage/>}/>
-                        <Route path={routes.faucet} element={<FaucetPage/>}/>
-                        <Route path={routes.converters} element={<ConvertEthPage/>}/>
+                        <Route index lazy={lazyPage(() => import('./pages/MainPage'))}/>
+                        <Route path={routes.blocks.one(routeParams.blockHeight)} lazy={lazyPage(() => import('./pages/SingleBlockPage'))}/>
+                        <Route path={routes.blocks.list} lazy={lazyPage(() => import('./pages/BlocksPage'))}/>
+                        <Route path={routes.finalityInfo.list} lazy={lazyPage(() => import('./pages/FinalityInfoPage'))}/>
+                        <Route path={routes.transactions.one(routeParams.transactionId)} lazy={lazyPage(() => import('./pages/SingleTransactionPage'))}/>
+                        <Route path={routes.leases.one(routeParams.leaseId)} lazy={lazyPage(() => import('./pages/SingleLeasePage'))}/>
+                        <Route path={routes.addresses.one(routeParams.address)} lazy={lazyPage(() => import('./pages/SingleAddressPage'))}/>
+                        <Route path={routes.addresses.one(routeParams.address, routeParams.tab)} lazy={lazyPage(() => import('./pages/SingleAddressPage'))}/>
+                        <Route path={routes.aliases.one(routeParams.alias)} lazy={lazyPage(() => import('./pages/SingleAliasPage'))}/>
+                        <Route path={routes.assets.one(routeParams.assetId)} lazy={lazyPage(() => import('./pages/SingleAssetPage'))}/>
+                        <Route path={routes.nodes.list} lazy={lazyPage(() => import('./pages/NodesPage'))}/>
+                        <Route path={routes.peers.list} lazy={lazyPage(() => import('./pages/PeersPage'))}/>
+                        <Route path={routes.faucet} lazy={lazyPage(() => import('./pages/FaucetPage'))}/>
+                        <Route path={routes.converters} lazy={lazyPage(() => import('./pages/ConvertEthPage'))}/>
                     </Route>
                 </Routes>
             </BrowserRouter>

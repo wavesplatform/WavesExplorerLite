@@ -281,7 +281,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helper-module-transforms@npm:^7.29.20":
+"@babel/helper-module-transforms@npm:^7.29.17, @babel/helper-module-transforms@npm:^7.29.20":
   version: 7.29.20
   resolution: "@babel/helper-module-transforms@npm:7.29.20"
   dependencies:
@@ -307,6 +307,13 @@ __metadata:
   version: 7.28.6
   resolution: "@babel/helper-plugin-utils@npm:7.28.6"
   checksum: 10c0/3f5f8acc152fdbb69a84b8624145ff4f9b9f6e776cb989f9f968f8606eb7185c5c3cfcf3ba08534e37e1e0e1c118ac67080610333f56baa4f7376c99b5f1143d
+  languageName: node
+  linkType: hard
+
+"@babel/helper-plugin-utils@npm:^7.29.17":
+  version: 7.29.17
+  resolution: "@babel/helper-plugin-utils@npm:7.29.17"
+  checksum: 10c0/29ec715e6852a03f97f9ccb0245b10a4f4109b6c71f304f52561928f4935637417b5269babcc22bc119e100cb21350e3257cf3576b5621f6bbcf1c376ae8cc99
   languageName: node
   linkType: hard
 
@@ -367,7 +374,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helper-validator-identifier@npm:^7.29.20":
+"@babel/helper-validator-identifier@npm:^7.29.17, @babel/helper-validator-identifier@npm:^7.29.20":
   version: 7.29.20
   resolution: "@babel/helper-validator-identifier@npm:7.29.20"
   checksum: 10c0/b549a82063188c5de9bc04b3700eb61ba013c05adc5af981eb4cb2a7fb6947432c3cb581edd5abfd869fa92c22e7466d90d7088b2e241a7731533aa6e938ac45
@@ -1027,16 +1034,16 @@ __metadata:
   linkType: hard
 
 "@babel/plugin-transform-modules-systemjs@npm:^7.29.0":
-  version: 7.29.0
-  resolution: "@babel/plugin-transform-modules-systemjs@npm:7.29.0"
+  version: 7.29.18
+  resolution: "@babel/plugin-transform-modules-systemjs@npm:7.29.18"
   dependencies:
-    "@babel/helper-module-transforms": "npm:^7.28.6"
-    "@babel/helper-plugin-utils": "npm:^7.28.6"
-    "@babel/helper-validator-identifier": "npm:^7.28.5"
-    "@babel/traverse": "npm:^7.29.0"
+    "@babel/helper-module-transforms": "npm:^7.29.17"
+    "@babel/helper-plugin-utils": "npm:^7.29.17"
+    "@babel/helper-validator-identifier": "npm:^7.29.17"
+    "@babel/traverse": "npm:^7.29.18"
   peerDependencies:
     "@babel/core": ^7.0.0-0
-  checksum: 10c0/44ea502f2c990398b7d9adc5b44d9e1810a0a5e86eebc05c92d039458f0b3994fe243efa9353b90f8a648d8a91b79845fb353d8679d7324cc9de0162d732771d
+  checksum: 10c0/bdad4c151ba7d5010153fd221b117ad9c53088d271f07b9b7cce1e369fccb3fa9c12349ccc17669c532a257e478cc9d27679884a051b8cd562e3c16737109524
   languageName: node
   linkType: hard
 
@@ -1549,7 +1556,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/traverse@npm:^7.29.17, @babel/traverse@npm:^7.29.20":
+"@babel/traverse@npm:^7.29.17, @babel/traverse@npm:^7.29.18, @babel/traverse@npm:^7.29.20":
   version: 7.29.20
   resolution: "@babel/traverse@npm:7.29.20"
   dependencies:
@@ -3436,34 +3443,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@waves/ride-js@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@waves/ride-js@npm:2.3.0"
+"@waves/ride-js@npm:3.0.0":
+  version: 3.0.0
+  resolution: "@waves/ride-js@npm:3.0.0"
   dependencies:
-    "@waves/ride-lang": "npm:^1.6.1"
-    "@waves/ride-repl": "npm:^1.6.1"
-    "@waves/ts-lib-crypto": "npm:^1.5.1"
-    axios: "npm:^1.13.6"
+    "@waves/ts-lib-crypto": "npm:^1.5.3"
+    axios: "npm:^1.21.1"
     buffer: "npm:^6.0.3"
-  checksum: 10c0/8830c2f65ea975a7e7f0e105f6afb536302a32ad4549a4ca00ec282af96f8f31d86216b73900a72ff480e8895f9dd7a7ad316d99c7f97ffdf322e2703edecfe2
+  checksum: 10c0/9b3b1f02b7ab0d2b2df24463b8a4da717ed34028a8f933f410710fc8ab1febccd787789ad15857f68753d55d290b39509cb123d85c3b87fae692a6aa3a27e2e8
   languageName: node
   linkType: hard
 
-"@waves/ride-lang@npm:^1.6.1":
-  version: 1.6.1
-  resolution: "@waves/ride-lang@npm:1.6.1"
-  checksum: 10c0/1897acc27290e8435f3dc4f53341e1890ded423ad7aabbde0ca0a95de3103c3f0a68c96b03b6cd574f16cfc35c597a41764b46bc20aa8c8d723b6b3c122ab8d3
-  languageName: node
-  linkType: hard
-
-"@waves/ride-repl@npm:^1.6.1":
-  version: 1.6.1
-  resolution: "@waves/ride-repl@npm:1.6.1"
-  checksum: 10c0/5878fdae44af9138ea83aae42ae349d2548eff4a354e5dee09b4727baf21efaa4e38a4f5f314590ad570859ccc5dee9e2d100e6fc216f6ea03a5e6e87dc69711
-  languageName: node
-  linkType: hard
-
-"@waves/ts-lib-crypto@npm:1.5.1, @waves/ts-lib-crypto@npm:^1.5.1":
+"@waves/ts-lib-crypto@npm:1.5.1":
   version: 1.5.1
   resolution: "@waves/ts-lib-crypto@npm:1.5.1"
   dependencies:
@@ -3487,6 +3478,19 @@ __metadata:
     js-sha3: "npm:^0.9.3"
     node-forge: "npm:^1.4.3"
   checksum: 10c0/26a26284710f1cb89cf867fd2291e8115d7b9d057cb448813d00c074982c7bde915139324e8cfee155f9b43849709a7c6e5ba497160ac1fbfce4c1c1ec94ea92
+  languageName: node
+  linkType: hard
+
+"@waves/ts-lib-crypto@npm:^1.5.3":
+  version: 1.5.3
+  resolution: "@waves/ts-lib-crypto@npm:1.5.3"
+  dependencies:
+    "@noble/curves": "npm:^2.4.0"
+    "@noble/hashes": "npm:^2.4.0"
+    js-sha256: "npm:^0.11.1"
+    js-sha3: "npm:^0.9.3"
+    node-forge: "npm:^1.4.3"
+  checksum: 10c0/29fcaf5a242239655f53b28cf0522ce7f1783c63ed07b56674bc9c78ff010ab1af74fbb9b163d0ddde8ff565d2cabb3dbfa9ca6b9bed3a032a81ba1e666703fe
   languageName: node
   linkType: hard
 
@@ -4036,7 +4040,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axios@npm:^1.13.6":
+"axios@npm:1.16.0":
+  version: 1.16.0
+  resolution: "axios@npm:1.16.0"
+  dependencies:
+    follow-redirects: "npm:^1.16.0"
+    form-data: "npm:^4.0.5"
+    proxy-from-env: "npm:^2.1.0"
+  checksum: 10c0/1c91a5221b77b76072026b4cc95ecdf38f7c3e33e63423abec09a85e6e9a12279637dcc9ac2ba1fc333e0c447fb3b0f46d7965acb5d7cea02d188e9c6d425c0b
+  languageName: node
+  linkType: hard
+
+"axios@npm:^1.21.1":
   version: 1.23.0
   resolution: "axios@npm:1.23.0"
   dependencies:
@@ -6259,7 +6274,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"follow-redirects@npm:^1.0.0, follow-redirects@npm:^1.16.2":
+"follow-redirects@npm:^1.0.0, follow-redirects@npm:^1.16.0, follow-redirects@npm:^1.16.2":
   version: 1.16.3
   resolution: "follow-redirects@npm:1.16.3"
   peerDependenciesMeta:
@@ -6304,7 +6319,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"form-data@npm:^4.0.4, form-data@npm:^4.0.6":
+"form-data@npm:^4.0.4, form-data@npm:^4.0.5, form-data@npm:^4.0.6":
   version: 4.0.7
   resolution: "form-data@npm:4.0.7"
   dependencies:
@@ -9501,6 +9516,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"proxy-from-env@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "proxy-from-env@npm:2.1.0"
+  checksum: 10c0/ed01729fd4d094eab619cd7e17ce3698b3413b31eb102c4904f9875e677cd207392795d5b4adee9cec359dfd31c44d5ad7595a3a3ad51c40250e141512281c58
+  languageName: node
+  linkType: hard
+
 "public-encrypt@npm:^4.0.3":
   version: 4.0.3
   resolution: "public-encrypt@npm:4.0.3"
@@ -9744,7 +9766,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:7.18.8, react-router@npm:^7.18.8":
+"react-router@npm:7.15.1":
+  version: 7.15.1
+  resolution: "react-router@npm:7.15.1"
+  dependencies:
+    cookie: "npm:^1.0.1"
+    set-cookie-parser: "npm:^2.6.0"
+  peerDependencies:
+    react: ">=18"
+    react-dom: ">=18"
+  peerDependenciesMeta:
+    react-dom:
+      optional: true
+  checksum: 10c0/3daff5404c7de1429447e735f1ee7e070d4f11632f589cec70c5171f2357be9cada2162f780bc9061eb153646109ad6e80c2d10a6b27256593f28a66945f4c76
+  languageName: node
+  linkType: hard
+
+"react-router@npm:7.18.8":
   version: 7.18.8
   resolution: "react-router@npm:7.18.8"
   dependencies:
@@ -11529,10 +11567,10 @@ __metadata:
     "@types/react": "npm:^19.1.10"
     "@types/react-dom": "npm:^19.1.7"
     "@waves/node-api-js": "npm:1.4.0-snapshot.2"
-    "@waves/ride-js": "npm:2.3.0"
+    "@waves/ride-js": "npm:3.0.0"
     "@waves/ts-lib-crypto": "npm:1.6.0-snapshot.1"
     amplitude-js: "npm:^8.21.9"
-    axios: "npm:^1.13.6"
+    axios: "npm:1.16.0"
     babel-jest: "npm:^30.0.5"
     babel-loader: "npm:^10.0.0"
     copy-webpack-plugin: "npm:14.0.0"
@@ -11562,7 +11600,7 @@ __metadata:
     react-google-recaptcha-v3: "npm:^1.11.0"
     react-infinite-scroller: "npm:^1.2.6"
     react-modal: "npm:3.16.3"
-    react-router: "npm:^7.18.8"
+    react-router: "npm:7.15.1"
     react-router-dom: "npm:^7.18.8"
     react-scroll-up: "npm:^1.4.0"
     react-test-renderer: "npm:^19.1.1"
