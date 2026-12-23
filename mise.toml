@@ -1,0 +1,3 @@
+[tools]
+node = "24"
+yarn = "{{ read_file(path=config_root ~ '/.yarnrc.yml') | split(pat='yarn-') | last | split(pat='.cjs') | first }}"

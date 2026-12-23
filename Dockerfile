@@ -1,4 +1,4 @@
-FROM node:15 AS build
+FROM node:24 AS build
 
 ARG CONF_SWITCH
 ENV CONF_SWITCH ${CONF_SWITCH:-buildOfficialProd}

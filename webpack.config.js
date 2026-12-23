@@ -13,7 +13,6 @@ const basePath = process.env.BASE_PATH || '/'
 var config = {
     resolve: {
         fallback: {
-            "crypto": require.resolve("crypto-browserify"),
             "vm": require.resolve("vm-browserify"),
             "stream": require.resolve("stream-browserify")
         }
